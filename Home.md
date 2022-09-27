@@ -12,3 +12,9 @@ Three commands I used today:
 ls -la to view hiddne files
 cd to change directory
 '|' character in a command to chain two commands together
+
+09/14 Lab 4: This lab was about setting up dhcp. I started by sshingg into the dhcp server, and configuring the conf file. If you do not configure it properly, dhcp will fail to start. After starting dhcp, i had to enable it at boot, so that it always starts up. Then, we had to configure the firewall to allow for incoming requests, bneing dhcp. After this, the last thing to do was assign out boxes to the new dhcp server. As an added bonus, we did an ip release and looked at the dhcp packets in wireshark, really cool.
+
+Securing SSH: For this lab, we had to secure SSH protocol. We cant have root sshing back and forth all the time, and so to secure it, we need to navigate to the /etc/ssh/sshd_conf file, and uncomment the allowrootssh part. After this, we attempted to ssh back into the dhcp as root, and it failed. We looked at the log files to see that the attempt was made, and denied.
+
+Linux File Permissions: This was the most difficult assignment so far, I watched a video regarding creating and manageing users, directories, and files in linux. We set up 2 folders, being management and marketing, and created two correlating groups. Then, we created users, added them to those groups, and set the permissions of the directories so that only those groups can interact with the files in them.
